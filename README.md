@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Kaiwen 👋</h1>
-  <p>Data Analyst · Rotterdan, NL</p>
+  <p>Data Analyst · Haarlem, NL</p>
 </div>
 
 ---
