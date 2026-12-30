@@ -26,6 +26,8 @@ I hold a Bachelor in Communication Science and minor in Data Science at the Univ
 
 ## 📂 Featured Projects
 
+**[📋 Job Application Tracker](https://github.com/Kai-Wen9295/job-application-tracker)** — Scheduled Claude workflow that reads job application emails in Gmail every day, adds new applications to a Google Sheet, and updates their status when a rejection or interview invitation arrives.
+
 **[🎫 Ticket Categorisation Workflow](https://github.com/Kai-Wen9295/ticket-categorisation-workflow)** — Four-step LLM workflow that anonymises HR tickets with a local model, defines clear subcategories, classifies the tickets, and scores how well the subcategories work.
 
 **[💬 Message Formulation on Sustainable Alternative Clothing Analysis](https://github.com/Kai-Wen9295/Message-Formulation-on-Sustainable-Alternative-Clothing.git)** — Conducted online experiment to examine the effects of outcome framing (gain vs. loss) and reference type (self-focused vs. other-focused appeals) analyzed via two-way ANOVA.
