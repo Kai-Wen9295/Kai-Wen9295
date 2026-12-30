@@ -20,7 +20,8 @@ I hold a Bachelor in Communication Science and minor in Data Science at the Univ
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Adobe Analytics](https://img.shields.io/badge/-Adobe%20Analytics-FF0000?style=flat-square&logo=adobe&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/-Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![LLMs](https://img.shields.io/badge/-LLMs-412991?style=flat-square&logo=openai&logoColor=white)
+![LLM workflow](https://img.shields.io/badge/-LLM%20workflow-412991?style=flat-square&logo=openai&logoColor=white)
+![Agentic workflow](https://img.shields.io/badge/-Agentic%20workflow-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
