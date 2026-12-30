@@ -20,16 +20,16 @@ I hold a Bachelor in Communication Science and minor in Data Science at the Univ
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Adobe Analytics](https://img.shields.io/badge/-Adobe%20Analytics-FF0000?style=flat-square&logo=adobe&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/-Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![LLM workflow](https://img.shields.io/badge/-LLM%20workflow-412991?style=flat-square&logo=openai&logoColor=white)
-![Agentic workflow](https://img.shields.io/badge/-Agentic%20workflow-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LLM Workflow](https://img.shields.io/badge/-LLM%20Workflow-412991?style=flat-square&logo=openai&logoColor=white)
+![Agentic Workflow](https://img.shields.io/badge/-Agentic%20Workflow-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
 ## 📂 Featured Projects
 
-**[📋 Job Application Tracker](https://github.com/Kai-Wen9295/job-application-tracker)** — Scheduled Claude workflow that reads job application emails in Gmail every day, adds new applications to a Google Sheet, and updates their status when a rejection or interview invitation arrives.
+**[📋 Job Application Tracker](https://github.com/Kai-Wen9295/job-application-tracker)** — Scheduled Agentic Workflow using Claude that reads job application emails in Gmail every day, adds new applications to a Google Sheet, and updates their status when a rejection or interview invitation arrives.
 
-**[🎫 Ticket Categorisation Workflow](https://github.com/Kai-Wen9295/ticket-categorisation-workflow)** — Four-step LLM workflow that anonymises HR tickets with a local model, defines clear subcategories, classifies the tickets, and scores how well the subcategories work.
+**[🎫 Ticket Categorisation Workflow](https://github.com/Kai-Wen9295/ticket-categorisation-workflow)** — Four-step human-in-the-loop LLM Workflow that anonymises HR tickets with a local model, defines clear subcategories, classifies the tickets, and scores how well the subcategories work.
 
 **[💬 Message Formulation on Sustainable Alternative Clothing Analysis](https://github.com/Kai-Wen9295/Message-Formulation-on-Sustainable-Alternative-Clothing.git)** — Conducted online experiment to examine the effects of outcome framing (gain vs. loss) and reference type (self-focused vs. other-focused appeals) analyzed via two-way ANOVA.
 
